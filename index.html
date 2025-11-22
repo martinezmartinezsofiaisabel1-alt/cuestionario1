@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Operativos: Windows, Linux y macOS</title>
+    <style>
+        /* CSS para diseño responsivo */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #007bff;
+        }
+        .os-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .os-card {
+            flex: 1 1 300px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .image-interactive {
+            width: 100%;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .image-interactive:hover {
+            transform: scale(1.1);
+        }
+        #quiz-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        #quiz-form {
+            display: none;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        #results {
+            display: none;
+            margin-top: 20px;
+        }
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .os-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sistemas Operativos: Windows, Linux y macOS</h1>
+    </header>
+    <div class="container">
+        <section id="info">
+            <h2>Información General sobre Sistemas Operativos</h2>
+            <p>Un sistema operativo (SO) es un software que gestiona los recursos de hardware y software de un computador, actuando como intermediario entre el usuario y el hardware. Su importancia radica en proporcionar una plataforma estable para ejecutar aplicaciones, gestionar recursos y asegurar la seguridad del sistema.</p>
+            
+            <div class="os-info">
+                <div class="os-card">
+                    <h3>Windows</h3>
+                    <p><strong>Definición:</strong> Windows es un SO desarrollado por Microsoft, orientado a usuarios domésticos y empresariales.</p>
+                    <p><strong>Importancia:</strong> Domina el mercado de PCs, facilitando el uso de software comercial y juegos.</p>
+                    <p><strong>Cómo funciona:</strong> Ejecuta procesos en un entorno multitarea, gestionando hardware a través de drivers.</p>
+                    <p><strong>Arquitectura:</strong> Híbrida, con kernel NT que soporta 32/64 bits.</p>
+                    <p><strong>Interfaz de Usuario:</strong> Gráfica (GUI) con menú Inicio y ventanas.</p>
+                    <p><strong>Procesos y Gestión de Memoria:</strong> Usa paginación y memoria virtual para multitarea.</p>
+                    <p><strong>Núcleo (Kernel):</strong> NT Kernel, monolítico híbrido.</p>
+                    <p><strong>Usabilidad:</strong> Fácil para principiantes, con actualizaciones automáticas.</p>
+                    <p><strong>Aplicaciones:</strong> Office, Adobe Suite, juegos AAA.</p>
+                    <img src="https://via.placeholder.com/300x200?text=Windows+Logo" alt="Windows Logo" class="image-interactive" onclick="alert('Imagen interactiva: Logo de Windows. Haz clic para más info.')">
+                </div>
+                
+                <div class="os-card">
+                    <h3>Linux</h3>
+                    <p><strong>Definición:</strong> SO de código abierto basado en Unix, con distribuciones como Ubuntu.</p>
+                    <p><strong>Importancia:</strong> Gratuito, seguro y usado en servidores (70% del web).</p>
+                    <p><strong>Cómo funciona:</strong> Usa comandos y scripts para gestionar recursos.</p>
+                    <p><strong>Arquitectura:</strong> Modular, con kernel Linux y shells.</p>
+                    <p><strong>Interfaz de Usuario:</strong> CLI y GUI (GNOME, KDE).</p>
+                    <p><strong>Procesos y Gestión de Memoria:</strong> Fork/exec para procesos, swapping para memoria.</p>
+                    <p><strong>Núcleo (Kernel):</strong> Monolítico, pero con módulos cargables.</p>
+                    <p><strong>Usabilidad:</strong> Personalizable, ideal para desarrolladores.</p>
+                    <p><strong>Aplicaciones:</strong> Apache, MySQL, herramientas de programación.</p>
+                    <img src="https://via.placeholder.com/300x200?text=Linux+Penguin" alt="Linux Penguin" class="image-interactive" onclick="alert('Imagen interactiva: Mascota de Linux. Haz clic para más info.')">
+                </div>
+                
+                <div class="os-card">
+                    <h3>macOS</h3>
+                    <p><strong>Definición:</strong> SO de Apple basado en Unix para Macs.</p>
+                    <p><strong>Importancia:</strong> Integrado con hardware Apple, enfocado en creatividad y seguridad.</p>
+                    <p><strong>Cómo funciona:</strong> Optimiza hardware Apple para rendimiento fluido.</p>
+                    <p><strong>Arquitectura:</strong> Basada en Darwin (BSD), con capas de Aqua para GUI.</p>
+                    <p><strong>Interfaz de Usuario:</strong> Elegante GUI con Dock y Mission Control.</p>
+                    <p><strong>Procesos y Gestión de Memoria:</strong> Usa Grand Central Dispatch para multitarea.</p>
+                    <p><strong>Núcleo (Kernel):</strong> XNU, híbrido (Mach + BSD).</p>
+                    <p><strong>Usabilidad:</strong> Intuitiva, con ecosistema Apple.</p>
+                    <p><strong>Aplicaciones:</strong> Final Cut Pro, Logic Pro, iWork.</p>
+                    <img src="https://via.placeholder.com/300x200?text=macOS+Logo" alt="macOS Logo" class="image-interactive" onclick="alert('Imagen interactiva: Logo de macOS. Haz clic para más info.')">
+                </div>
+            </div>
+        </section>
+        
+        <section id="quiz-section">
+            <h2>Cuestionario sobre Sistemas Operativos</h2>
+            <label for="student-name">Ingresa tu nombre:</label>
+            <input type="text" id="student-name" placeholder="Tu nombre" required>
+            <button id="start-quiz">Iniciar Cuestionario</button>
+            
+            <form id="quiz-form">
+                <div id="questions-container"></div>
+                <button type="submit">Enviar Respuestas</button>
+            </form>
+            
+            <div id="results"></div>
+        </section>
+    </div>
+    
+    <script>
+        // Banco de al menos 50 preguntas
+        const questionBank = [
+            { question: "¿Qué empresa desarrolla Windows?", options: ["Microsoft", "Apple", "Google", "IBM"], correct: 0 },
+            { question: "¿Linux es de código abierto?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS está basado en qué?", options: ["Unix", "Windows NT", "DOS", "Android"], correct: 0 },
+            { question: "¿Qué es el kernel en un SO?", options: ["Núcleo del sistema", "Interfaz gráfica", "Aplicación", "Hardware"], correct: 0 },
+            { question: "¿Windows usa memoria virtual?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué distribución de Linux es popular para principiantes?", options: ["Ubuntu", "Arch", "Gentoo", "Slackware"], correct: 0 },
+            { question: "¿macOS se ejecuta solo en hardware Apple?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es la GUI?", options: ["Interfaz Gráfica de Usuario", "Gestión de Memoria", "Kernel", "Proceso"], correct: 0 },
+            { question: "¿Linux es gratuito?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué kernel usa macOS?", options: ["XNU", "NT", "Linux", "Monolithic"], correct: 0 },
+            { question: "¿Windows es multitarea?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es swapping en gestión de memoria?", options: ["Intercambio de datos a disco", "Ejecución de procesos", "Interfaz", "Kernel"], correct: 0 },
+            { question: "¿Linux se usa en servidores?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS tiene Dock?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es un proceso en SO?", options: ["Programa en ejecución", "Archivo", "Dispositivo", "Red"], correct: 0 },
+            { question: "¿Windows tiene menú Inicio?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Linux tiene shells como Bash?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS es basado en Darwin?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué gestiona el kernel?", options: ["Hardware y procesos", "Solo aplicaciones", "Redes", "Usuarios"], correct: 0 },
+            { question: "¿Windows soporta 64 bits?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Linux es personalizable?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS integra con iPhone?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es paginación en memoria?", options: ["División en páginas", "Ejecución secuencial", "Interfaz", "Kernel"], correct: 0 },
+            { question: "¿Windows es para juegos?", options: ["Sí, popular", "No"], correct: 0 },
+            { question: "¿Linux tiene GNOME?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS usa Aqua para GUI?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es multitarea?", options: ["Ejecutar múltiples procesos", "Un solo proceso", "Apagar sistema", "Instalar apps"], correct: 0 },
+            { question: "¿Windows actualiza automáticamente?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Linux es seguro?", options: ["Sí, generalmente", "No"], correct: 0 },
+            { question: "¿macOS es para creativos?", options: ["Sí, enfocado", "No"], correct: 0 },
+            { question: "¿Qué es fork en Linux?", options: ["Crear proceso hijo", "Eliminar archivo", "Conectar red", "Instalar paquete"], correct: 0 },
+            { question: "¿Windows tiene Cortana?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Linux usa paquetes como apt?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS tiene Siri?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es el núcleo monolítico?", options: ["Todo en un módulo", "Separado", "Híbrido", "Virtual"], correct: 0 },
+            { question: "¿Windows es híbrido?", options: ["Sí, kernel NT", "No"], correct: 0 },
+            { question: "¿Linux soporta muchos hardwares?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS es Unix-like?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué gestiona la memoria virtual?", options: ["Espacio en disco como RAM", "Solo RAM física", "Procesos", "Archivos"], correct: 0 },
+            { question: "¿Windows tiene Explorer?", options: ["Sí, gestor de archivos", "No"], correct: 0 },
+            { question: "¿Linux tiene terminal?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿macOS tiene Finder?", options: ["Sí", "No"], correct: 0 },
+            { question: "¿Qué es usabilidad en SO?", options: ["Facilidad de uso", "Velocidad", "Seguridad", "Costo"], correct: 0 },
+            { question: "¿Windows es costoso?", options: ["Sí, licenciado", "No, gratuito"], correct: 0 },
+            { question: "¿Linux es para desarrolladores?", options: ["Sí, ideal", "No"], correct: 0 },
+            { question: "¿macOS integra hardware?", options: ["Sí, optimizado", "No"], correct: 0 },
+            { question: "¿Qué es Grand Central Dispatch?", options: ["Multitarea en macOS", "Kernel de Windows", "Shell de Linux", "GUI"], correct: 0 },
+            { question: "¿Windows tiene DirectX?", options: ["Sí, para gráficos", "No"], correct: 0 },
+            { question: "¿Linux tiene Vulkan?", options: ["Sí, soporta", "No"], correct: 0 },
+            { question: "¿macOS tiene Metal?", options: ["Sí, API gráfica", "No"], correct: 0 },
+            { question: "¿Qué es un driver en SO?", options: ["Software para hardware", "Aplicación", "Proceso", "Memoria"], correct: 0 }
+        ]; // 50 preguntas mínimas
+
+        // Lógica del cuestionario
+        const startButton = document.getElementById('start-quiz');
+        const quizForm = document.getElementById('quiz-form');
+        const studentNameInput = document.getElementById('student-name');
+        const questionsContainer = document.getElementById('questions-container');
+        const resultsDiv = document.getElementById('results');
+        
+        let selectedQuestions = [];
+        let studentName = '';
+        
+        startButton.addEventListener('click', () => {
+            studentName = studentNameInput.value.trim();
+            if (studentName === '') {
+                alert('Por favor, ingresa tu nombre.');
+                return;
+            }
+            
+            // Seleccionar 10 preguntas aleatorias
+            selectedQuestions = [];
+            const shuffled = [...questionBank].sort(() => 0.5 - Math.random());
+            selectedQuestions = shuffled.slice(0, 10);
+            
+            // Generar HTML para preguntas
+            questionsContainer.innerHTML = '';
+            selectedQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.classList.add('question');
+                questionDiv.innerHTML = `<p>${index + 1}. ${q.question}</p>`;
+                q.options.forEach((opt, optIndex) => {
+                    questionDiv.innerHTML += `
+                        <label>
+                            <input type="radio" name="q${index}" value="${optIndex}">
+                            ${opt}
+                        </label>
+                    `;
+                });
+                questionsContainer.appendChild(questionDiv);
+            });
+            
+            quizForm.style.display = 'block';
+            startButton.style.display = 'none';
+            studentNameInput.disabled = true;
+        });
+        
+        quizForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let correct = 0;
+            let incorrect = 0;
+            const answers = [];
+            
+            selectedQuestions.forEach((q, index) => {
+                const selected = document.querySelector(`input[name="q${index}"]:checked`);
+                if (selected) {
+                    const userAnswer = parseInt(selected.value);
+                    if (userAnswer === q.correct) {
+                        correct++;
+                        answers.push(`<p style="color: green;">${index + 1}. Correcta: ${q.options[q.correct]}</p>`);
+                    } else {
+                        incorrect++;
+                        answers.push(`<p style="color: red;">${index + 1}. Incorrecta. Correcta: ${q.options[q.correct]}</p>`);
+                    }
+                } else {
+                    incorrect++;
+                    answers.push(`<p style="color: red;">${index + 1}. No respondida. Correcta: ${q.options[q.correct]}</p>`);
+                }
+            });
+            
+            resultsDiv.innerHTML = `
+                <h3>Resultados para ${studentName}</h3>
+                <p>Acertadas: ${correct}</p>
+                <p>Fallidas: ${incorrect}</p>
+                ${answers.join('')}
+            `;
+            resultsDiv.style.display = 'block';
+            quizForm.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
